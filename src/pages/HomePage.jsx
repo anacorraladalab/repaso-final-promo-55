@@ -95,7 +95,7 @@ const HomePage = () => {
             />
 
             <section>
-                <h2>Listado de contactos</h2>
+                <h2>Lista de contactos</h2>
                 <UserList
                     users={users}
                     name={name}
