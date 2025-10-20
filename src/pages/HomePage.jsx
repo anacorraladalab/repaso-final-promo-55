@@ -83,6 +83,9 @@ const HomePage = () => {
 
     return (
         <>
+            <header>
+                <h2>Este es mi primer título creando una rama</h2>
+            </header>
             <Filters
                 updateName={updateName}
                 updateCountry={updateCountry}
